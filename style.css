@@ -1,0 +1,228 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    z-index: 1000;
+    height: 60px;
+}
+
+.nav-container{
+    width: 90%;
+    margin: auto;
+    padding: 14px 0;
+    line-height: 40px; 
+}
+
+.logo{
+    display: inline-block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffd690;
+    width: 50%;
+}
+
+.nav-links{
+    display: inline-block;
+    text-align: right;
+    width: 49%;
+    vertical-align: middle;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    margin-left: 18px;
+}
+
+.hero{
+    height: 100vh;
+    background-image: url("./pexels-jplenio-2850287.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.overlay{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+.hero-inner{
+    position: relative;
+    top: 35%;
+    width: 85%;
+    margin: auto;
+}
+
+.hero-left{
+    display: inline-block;
+    width: 40%;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.hero-left img{
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffd690;
+    box-shadow: 4px 4px 10px #ffd690;
+}
+
+.hero-right{
+    color: white;
+    display: inline-block;
+    width: 55%;
+    vertical-align: middle;
+    /* padding-left: 40px; */
+}
+
+.hero-right h1{
+    font-size: 48xp;
+    margin-bottom: 6px;
+}
+
+.hero-right h2{
+    font-size: 22px;
+    color: #ffd690;
+    margin-bottom: 16px;
+}
+
+.hero-right p{
+    font-size: 16px;
+    max-width: 520px;
+    line-height: 1.8;
+    opacity: 0.8;
+}
+
+/* SERVICES STYLING */
+
+.service{
+    /* padding: 120px 12%; */
+    padding-top: 120px;
+    padding-bottom: 40px;
+    padding-left: 18%;
+    padding-right: 18%;
+    text-align: center;
+}
+
+.service h2{
+    font-size: 40px;
+    color: #ffd369;
+    background-color: rgba(0, 0, 0, 0.75);
+    width: 50%;
+    margin: auto;
+    border: 1px solid #ffd369;
+    border-radius: 10px;
+    text-shadow: 2px 2px 1px white;
+    box-shadow: 0px 0px 3px 3px #ffd369;
+}
+
+.service p{
+    max-width: 750px;
+    margin: auto;
+    font-weight: bold;
+    font-size: 30px;
+    line-height: 50px;
+}
+
+.service-card{
+    display: inline-block;
+    width: 270px;
+    margin: 16px;
+    border: 2px solid #ffd369;
+    border-radius: 20px;
+    padding: 28px 22px;
+    height: 150px;
+    vertical-align: top;
+}
+
+.service-card:hover{
+    scale: inherit;
+    box-shadow: 0px 0px 20px 10px black;
+    border: 2px solid black;
+}
+
+.service-card h3{
+    font-size: 30px;
+}
+
+.section-sub{
+    margin-top: 15px !important;
+    font-size: 35px !important;
+    color: red;
+}
+
+.service-card p{
+    font-size: 20px;
+}
+
+/* PORTGILIO STYLING */
+
+.portfilio{
+    /* background-color: #ffd369; */
+    padding: 10px 18%;
+    text-align: center;
+}
+
+.portfilio h1{
+    font-size: 40px;
+    color: #ffd369;
+    background-color: rgba(0, 0, 0, 0.75);
+    width: 50%;
+    margin: auto;
+    border: 1px solid #ffd369;
+    border-radius: 10px;
+    text-shadow: 2px 2px 1px white;
+    box-shadow: 0px 0px 3px 3px #ffd369;
+}
+
+.portfilio-sub{
+    margin-top: 50px;
+    max-width: 750px;
+    margin: auto;
+    font-weight: bold;
+    font-size: 30px;
+    line-height: 50px;
+    margin-top: 15px;
+    font-size: 35px;
+    color: red;
+}
+
+.portfilio-card{
+    display: inline-block;
+    width: 270px;
+    margin: 16px;
+    border-radius: 20px;
+    border: 2px solid #ffd369;
+    padding: 2px;
+}
+
+.portfilio-img{
+    height: 170px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+
+.p1, .p2, .p3, .p4, .p5 ,.p6{
+    background-image: url(./coding_background.webp);
+}
+
+.portfilio-card h3{
+    padding: 0px 14px 14px;
+    color: white;
+    font-size: 20px;
+}
